@@ -4,4 +4,5 @@ With this NancyFx SSVE extender library, you can able to add new functionality t
 
 [[How to use?]]
 
+[[Examples]]
 
