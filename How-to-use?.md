@@ -25,3 +25,15 @@ protected override void ConfigureApplicationContainer(TinyIoCContainer container
                     });
         }
 ```
+
+Now, you can use the @Equal in your HTML files. Example:
+
+```html
+                                <label for="AddressTypeId">Address type:</label>
+                                <select class="form-control" id="AddressTypeId" name="AddressTypeId" form="cim">
+                                    @Each.addressType
+                                    <option value="@Current.Key" @Equal.@Current.Key|@Model.cimek.AddressTypeId|selected >@Current.Value</option>
+                                    @EndEach
+                                </select>
+
+```
