@@ -2,7 +2,7 @@
 
 This example compare **Model.Address.AddressTypeId** value with **@Current.Key** value within **@Each** cycle:
 
-C# clasess:
+C# classes:
 ```csharp
 public class Address
 {
