@@ -38,4 +38,4 @@ Now, you can use the @Equal in your HTML files. Example:
 
 ```
 
-This code compare the ?@Current.Key? to the ?Modell.Address.AddressTypeId?. If equal, then it write the string: ?selected?
+This code compare the **@Current.Key** to the **Modell.Address.AddressTypeId**. If equal, then it write the string: **selected**
