@@ -37,7 +37,7 @@ HTML code:
 </select>
 ```
 
-This code compare the **@Current.Key** to the **Modell.Address.AddressTypeId**. If equal, then it write the string: **selected**
+If equal, then it write the string: **selected**
 
 ## How to use @EqualNot?
 This example compare the Model.User.UserName to _"Admin"_, and if not equal, disabled the button.
