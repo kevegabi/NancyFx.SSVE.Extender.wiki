@@ -1,8 +1,11 @@
-## First steps
+## How to use NancyFx.SSVE.Extender?
 
-# 1. Add the NancyFx.SSVE.Extender.dll to your project References.
+### 1. Step
+Add the NancyFx.SSVE.Extender.dll to your project References.
 
-# 2. Next, add the ConfigureApplicationContainer in your Bootstrap.cs:
+### 2. Step
+Add the ConfigureApplicationContainer in your Bootstrap.cs:
+
 ```csharp
 using NancyFx.SSVE.Extender
 .
