@@ -2,10 +2,11 @@ Welcome to the NancyFx.SSVE.Extender wiki!
 
 With this NancyFx SSVE extender library, you can able to add new functionality to your exist SSVE pages.
 
-_How to use?_
+## How to use?
 
 First, you need to add the Referencies to NancyFx.SSVE.Extender.  Next, in your Bootstrap.cs add this code snippet:
-@protected override void ConfigureApplicationContainer(TinyIoCContainer container)
+```csharp
+protected override void ConfigureApplicationContainer(TinyIoCContainer container)
         {
             base.ConfigureApplicationContainer(container);
 
@@ -21,4 +22,5 @@ First, you need to add the Referencies to NancyFx.SSVE.Extender.  Next, in your 
                         new EqualTokenViewEngineMatcher()
                         };
                     });
-        }@
+        }
+```
