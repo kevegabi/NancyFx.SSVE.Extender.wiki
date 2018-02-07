@@ -1,4 +1,4 @@
-##Compare model value within **@Each** cycle:
+## Compare model value within **@Each** cycle:
 
 ```html
 <label for="AddressTypeId">Address type:</label>
@@ -12,4 +12,4 @@
 
 This code compare the **@Current.Key** to the **Modell.Address.AddressTypeId**. If equal, then it write the string: **selected**
 
-##Compare model value, and if not equal, disable the button
+## Compare model value, and if not equal, disable the button
