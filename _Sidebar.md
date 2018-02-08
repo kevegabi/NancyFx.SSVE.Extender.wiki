@@ -1,7 +1,7 @@
 # Overview
 [[Quick start]]
 
-[[Extensions]]
+# Extensions
 * [[EqualTokenViewEngineMatcher]] 
 * [[ObfuscateLinkTokenViewEngineMatcher]]
 
