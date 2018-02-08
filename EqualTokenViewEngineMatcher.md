@@ -8,4 +8,4 @@ Typical use (if the user hasn't **Admin** right):
 <button name="Delete" @EqualNot.@Model.UserRight|Admin|disabled;>Delete</button>
 ```
 
-Check the detailed example here: [[Examples]]
+Check the detailed example here: [[@Equal examples]]
