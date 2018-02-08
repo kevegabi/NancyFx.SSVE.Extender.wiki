@@ -1,3 +1,3 @@
 With this NancyFx SSVE extender library, you can able to add new functionality to your exist SSVE pages.
 
-Currently it has two new ViewEngineMatcher: **[@Equal](Equal)@Equal** and **@ObfuscateLink**
+Currently it has two new ViewEngineMatcher: **[@Equal](EqualTokenViewEngineMatcher)** and **[@ObfuscateLink](ObfuscateLinkTokenViewEngineMatcher)**
