@@ -4,7 +4,9 @@ If you want to hide a link or e-mail, use the **@ObfuscateLink**.
 Usage:
 @ObfuscateLink.@PlainText;
 
-Example:
+Typical use:
 ```html
 <a href="mailto: @@ObfuscateLink.@Model.EmailAddress;">Contact Us!</a>
 ```
+
+Check the detailed example here: [[Examples]]
