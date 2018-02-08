@@ -1,0 +1,7 @@
+With @EqualTokenViewEngineMatcher you can check two parameter equality, and if it's (not) equal, return a prespecified string.
+
+Use:
+@Equal(Not).LeftItem|RightItem|ResultString;
+
+Typical use (if the user hasn't **Admin** right):
+<button name="Delete" @EqualNot.@Model.UserRight|Admin|disabled;>Delete</button>
