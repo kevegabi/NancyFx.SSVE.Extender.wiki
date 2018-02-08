@@ -1,7 +1,7 @@
 # Overview
 [[Quick start]]
 
-[[Features]]
+[[Extensions]]
 
 [[Examples]]
 
