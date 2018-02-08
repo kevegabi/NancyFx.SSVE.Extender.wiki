@@ -6,5 +6,6 @@
 * [[ObfuscateLinkTokenViewEngineMatcher]]
 
 # Examples
-[[Equal examples]]
+[[@Equal examples]]
+[[@ObfuscateLink examples]]
 
