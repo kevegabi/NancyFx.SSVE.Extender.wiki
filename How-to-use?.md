@@ -22,10 +22,12 @@ protected override void ConfigureApplicationContainer(TinyIoCContainer container
          return new List<ISuperSimpleViewEngineMatcher>()
          {
           // This matcher provides support for @Equal. tokens
-           new EqualTokenViewEngineMatcher()
+          new EqualTokenViewEngineMatcher(),
+          // This matcher provides support for @ObfuscateLink. tokens
+          new ObfuscateLinkTokenViewEngineMatcher(),
          };
        });
  }
 ```
 
-Now, you can use the **@Equal** or **@EqualNot** in your HTML files. 
+Now, you can use the **@Equal** or **@EqualNot** **@ObfuscateLink** in your HTML files. 
