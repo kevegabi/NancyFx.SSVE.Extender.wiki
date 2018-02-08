@@ -2,6 +2,7 @@
 [[Quick start]]
 
 [[Extensions]]
+ ##[[Extensions]]
 
 [[Examples]]
 
