@@ -5,4 +5,6 @@ Usage:
 @ObfuscateLink.@PlainText;
 
 Example:
+```html
 <a href="mailto: @@ObfuscateLink.@Model.EmailAddress;">Contact Us!</a>
+```
