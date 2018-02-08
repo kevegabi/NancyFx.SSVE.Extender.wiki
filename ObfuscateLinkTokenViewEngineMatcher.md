@@ -9,4 +9,4 @@ Typical use:
 <a href="mailto: @@ObfuscateLink.@Model.EmailAddress;">Contact Us!</a>
 ```
 
-Check the detailed example here: [[Examples]]
+Check the detailed example here: [[@ObfuscateLink examples]]
